@@ -1,0 +1,7 @@
+{
+  "name": "ICY: Influencer Intelligence Platform",
+  "description": "AI-powered marketplace connecting brands with influencers using data-driven matching and real-time intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
